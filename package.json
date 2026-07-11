@@ -1,0 +1,29 @@
+{
+  "name": "sicsun-ai",
+  "version": "1.0.0",
+  "description": "Hệ thống dự đoán Tài/Xỉu Sicbo kết hợp 10 thuật toán AI, chạy server API tự động cập nhật",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./server": "./src/sicsun.js",
+    "./manager": "./src/manager.js",
+    "./algorithms": "./src/algorithms.js"
+  },
+  "scripts": {
+    "start": "node example/sicsun.js",
+    "dev": "node --watch example/sicsun.js",
+    "test": "echo \"Chưa có bộ kiểm thử\" && exit 0"
+  },
+  "keywords": ["sicbo", "tai-xiu", "ai", "prediction", "fastify", "markov", "ngram"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "fastify": "^4.28.0",
+    "@fastify/cors": "^9.0.1",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
